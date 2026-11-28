@@ -81,10 +81,10 @@ else:
 
 # Baaki details
 st.sidebar.info("""
-* **Name:** Shailesh Dobhal
+* **Name:** Shailesh Dobhal & Prerak khatri
 * **Role:** Electrical Engineering Student
 * **Email:** shaileshdobhal97@gmail.com  
-* **Role number:** 740970105010
+* **Role number:** 740970105010, 740970105007
 
 This project uses **Deep Learning (ANN)** to predict property rates in Bangalore.
 """)
